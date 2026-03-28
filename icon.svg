@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0f1013"/>
+  <!-- Depósito cilíndrico -->
+  <rect x="156" y="120" width="200" height="280" rx="20" fill="#1a1c21" stroke="#2e3138" stroke-width="6"/>
+  <!-- Tapa superior -->
+  <rect x="176" y="100" width="160" height="30" rx="10" fill="#2e3138"/>
+  <!-- Nivel de gasolina (ámbar) -->
+  <rect x="162" y="260" width="188" height="134" rx="0" fill="#f59e0b" opacity="0.85"/>
+  <rect x="162" y="390" width="188" height="6" rx="0" fill="#f59e0b"/>
+  <!-- Clip para el nivel -->
+  <rect x="156" y="120" width="200" height="280" rx="20" fill="none" stroke="#2e3138" stroke-width="6"/>
+  <!-- Tubería salida -->
+  <rect x="240" y="85" width="32" height="40" rx="6" fill="#2e3138"/>
+  <!-- Indicador ámbar pequeño -->
+  <circle cx="356" cy="200" r="18" fill="#f59e0b" opacity="0.9"/>
+</svg>
